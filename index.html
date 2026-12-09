@@ -115,9 +115,8 @@
     }
     .project:last-child { border-bottom: 1px solid var(--line); }
     .project-intro { min-width: 0; padding-top: .35rem; }
-    .tower-status {
+    .project-status {
       display: inline-block;
-      margin-inline-start: .5rem;
       padding: .2em .65em;
       border: 1px solid #507ac0;
       border-radius: .25rem;
@@ -128,6 +127,8 @@
       letter-spacing: 0;
       white-space: nowrap;
     }
+    .category .project-status { margin-inline-start: .5rem; }
+    .project-status-line { margin-top: .75rem; }
     .category { color: var(--blue); font-size: .875rem; letter-spacing: .08em; font-weight: 650; }
     .project h3 { margin-top: .62rem; font-size: clamp(1.5rem, 2.7vw, 2.3rem); letter-spacing: -.055em; line-height: 1.19; overflow-wrap: anywhere; }
     .project-summary { color: var(--muted); margin-top: .9rem; word-break: keep-all; overflow-wrap: anywhere; }
@@ -508,8 +509,7 @@
             <p class="category">PROJECT</p>
             <h3 id="crime-scene-title">VR 크라임씬 맵 제작</h3>
             <p class="project-duration"><strong>산장 작업 기간</strong> <time datetime="2026-10-15">2026.10.15</time> ~ <time datetime="2026-12-03">2026.12.03</time></p>
-            <p class="project-summary">방송 플랫폼 soop 버츄얼 스트리머 나나문님의 방송용으로 제작 중인 VR 크라임씬 맵입니다. 2027년 1월 중 방송에서 처음 플레이할 예정입니다.</p>
-            <p class="project-tools">VR 환경 제작</p>
+            <p class="project-status-line"><span class="project-status">제작 중</span></p>
           </div>
           <div class="gallery" role="group" aria-labelledby="crime-scene-title" data-gallery>
             <div class="gallery-tabs" role="tablist" aria-label="작품 이미지 보기">
@@ -867,7 +867,7 @@
 
         <article class="project" data-category="prop" id="tower-defense">
           <div class="project-intro">
-            <p class="category">PROP <span class="tower-status">개발 중</span></p>
+            <p class="category">PROP <span class="project-status">개발 중</span></p>
             <h3 id="tower-defense-title">타워 디펜스 게임 오브젝트 리터칭</h3>
             <p class="project-summary">개발 중인 타워 디펜스 게임 《Age of Guardians: 정복의 시대》에 사용할 오브젝트를 Tripo 3D로 생성하고 리터칭했습니다. 필요한 3D 오브젝트는 제작 요청을 받을 때마다 약 2~3일을 잡아 작업했습니다.</p>
             <p class="project-tools">Tripo 3D · 리터칭</p>
